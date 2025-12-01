@@ -6,7 +6,7 @@ import { useLogin } from './src/store/auth';
 const App = () => {
   const { data } = useLogin();
 
-  return data ? <Home /> : <Login />;
+  return data?.accessToken ? <Home /> : <Login />;
 };
 
 export default App;
